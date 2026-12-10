@@ -3,9 +3,9 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: DE+GTHost
+- name: CA+GTHost
   type: vmess
-  server: 216.106.187.137
+  server: 158.51.123.34
   port: 443
   uuid: ee716238-0808-4db5-a6be-145dab475114
   alterId: 0
@@ -17,44 +17,24 @@ proxies:
     headers:
       Host: avgobeat.org
   tls: true
-- name: SG+Viewqwest Pte
-  type: vmess
-  server: 195.133.135.238
-  port: 10086
-  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
-  alterId: 0
-  cipher: auto
-  udp: true
-- name: US+Cloudflare
-  type: vmess
-  server: 104.24.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ''
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-- name: US+Cloudflare 2
+- name: SG+Google Cloud
   type: trojan
-  server: us02.node.qixi.best
-  port: 443
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  server: hkff.fzvip1.com
+  port: 27110
+  password: 9ec9f3de-cb43-418e-9377-22e5e404c784
   udp: true
-  network: ws
-  ws-opts:
-    path: /download
-    headers:
-      Host: us02.node.qixi.best
   tls: true
-  sni: us02.node.qixi.best
-  client-fingerprint: firefox
-- name: US+Cloudflare 3
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: TW+Chunghwa Telecom Co.
+  type: trojan
+  server: 203.74.127.194
+  port: 20005
+  password: aa2a99aedbb0487a
+  udp: true
+  tls: true
+  sni: it194.pacemakere.com
+- name: US+Cloudflare
   type: vmess
   server: 104.21.7.133
   port: 443
@@ -68,9 +48,9 @@ proxies:
     headers:
       Host: vmess.lbw666.dpdns.org
   tls: true
-- name: US+Cloudflare 4
+- name: US+Cloudflare 2
   type: vmess
-  server: 104.27.0.1
+  server: 104.21.0.1
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -82,6 +62,37 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
   tls: true
+  servername: v2ray1.dozapp.xyz
+- name: US+Cloudflare 3
+  type: vmess
+  server: 104.21.80.180
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+- name: US+Cloudflare 4
+  type: vmess
+  server: hawk-appreciated-lately-aqua.trycloudflare.com
+  port: 443
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+    headers:
+      Host: hawk-appreciated-lately-aqua.trycloudflare.com
+  tls: true
+  servername: hawk-appreciated-lately-aqua.trycloudflare.com
 - name: US+GTHost
   type: vmess
   server: avgobeat.org
@@ -96,25 +107,9 @@ proxies:
     headers:
       Host: ''
   tls: true
-- name: US+Tencent Cloud Computing
-  type: vmess
-  server: 43.153.118.10
-  port: 55578
-  uuid: ed19b834-99fa-4845-cdea-05417a6a7798
-  alterId: 0
-  cipher: auto
-  udp: true
-- name: US+Tencent Cloud Computing 2
-  type: vmess
-  server: 43.153.118.10
-  port: 14311
-  uuid: 390d2463-b312-4d37-b986-867bd2c57384
-  alterId: 0
-  cipher: auto
-  udp: true
 - name: US+WPEngine
   type: vmess
-  server: 141.193.213.20
+  server: 141.193.213.21
   port: 8443
   uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
   alterId: 0
