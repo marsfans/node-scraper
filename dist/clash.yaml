@@ -3,9 +3,9 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: CA+GTHost
+- name: DE+GTHost
   type: vmess
-  server: 158.51.123.34
+  server: 216.106.187.137
   port: 443
   uuid: ee716238-0808-4db5-a6be-145dab475114
   alterId: 0
@@ -17,23 +17,60 @@ proxies:
     headers:
       Host: avgobeat.org
   tls: true
-- name: SE+NetCrafters OU
-  type: trojan
-  server: 45.15.141.189
-  port: 443
-  password: JQpmyRAQPhwTYTLRcBttwL1ARmE-3V-1
+- name: SG+Viewqwest Pte
+  type: vmess
+  server: 195.133.135.238
+  port: 10086
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+  alterId: 0
+  cipher: auto
   udp: true
-  network: grpc
-  grpc-opts:
-    grpc-service-name: trgrpc
-  tls: true
-  sni: main.rf-video.shop
-  client-fingerprint: firefox
-  alpn:
-  - h2
 - name: US+Cloudflare
   type: vmess
-  server: 104.21.57.84
+  server: 104.24.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ''
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+- name: US+Cloudflare 2
+  type: trojan
+  server: us02.node.qixi.best
+  port: 443
+  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  udp: true
+  network: ws
+  ws-opts:
+    path: /download
+    headers:
+      Host: us02.node.qixi.best
+  tls: true
+  sni: us02.node.qixi.best
+  client-fingerprint: firefox
+- name: US+Cloudflare 3
+  type: vmess
+  server: 104.21.7.133
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+  tls: true
+- name: US+Cloudflare 4
+  type: vmess
+  server: 104.27.0.1
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -45,50 +82,36 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
   tls: true
-  servername: v2ray1.dozapp.xyz
-- name: US+Cloudflare 2
+- name: US+GTHost
   type: vmess
-  server: 104.27.0.1
+  server: avgobeat.org
   port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  uuid: ee716238-0808-4db5-a6be-145dab475114
   alterId: 0
   cipher: auto
   udp: true
   network: ws
   ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-- name: US+Cloudflare 3
-  type: vmess
-  server: 172.67.152.183
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
+    path: /linkvws
     headers:
       Host: ''
   tls: true
-  servername: vmess.lbw666.dpdns.org
-- name: US+NetLab Global
+- name: US+Tencent Cloud Computing
   type: vmess
-  server: 154.9.249.77
-  port: 20244
-  uuid: b085d8e6-42c1-4d24-9d88-f55ec5b68842
+  server: 43.153.118.10
+  port: 55578
+  uuid: ed19b834-99fa-4845-cdea-05417a6a7798
   alterId: 0
   cipher: auto
   udp: true
-  network: ws
-  ws-opts:
-    path: /b085d8e6
-    headers:
-      Host: 154.9.249.77
+- name: US+Tencent Cloud Computing 2
+  type: vmess
+  server: 43.153.118.10
+  port: 14311
+  uuid: 390d2463-b312-4d37-b986-867bd2c57384
+  alterId: 0
+  cipher: auto
+  udp: true
 - name: US+WPEngine
   type: vmess
   server: 141.193.213.20
