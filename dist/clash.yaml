@@ -3,9 +3,9 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: CA+GTHost
+- name: DE+GTHost
   type: vmess
-  server: 158.51.123.34
+  server: 216.106.187.137
   port: 443
   uuid: ee716238-0808-4db5-a6be-145dab475114
   alterId: 0
@@ -17,26 +17,32 @@ proxies:
     headers:
       Host: avgobeat.org
   tls: true
-- name: SG+Google Cloud
-  type: trojan
-  server: hkff.fzvip1.com
-  port: 27110
-  password: 9ec9f3de-cb43-418e-9377-22e5e404c784
+  servername: avgobeat.org
+- name: GB+Regxa
+  type: vmess
+  server: 83.147.19.242
+  port: 8448
+  uuid: ec23abba-e6ae-395a-8986-2bd39a377a78
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: TW+Chunghwa Telecom Co.
-  type: trojan
-  server: 203.74.127.194
-  port: 20005
-  password: aa2a99aedbb0487a
+  network: ws
+  ws-opts:
+    path: /xray/vmess
+    headers:
+      Host: google.com
+- name: SG+Viewqwest Pte
+  type: vmess
+  server: 195.133.135.238
+  port: 10086
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
-  sni: it194.pacemakere.com
+  network: raw
 - name: US+Cloudflare
   type: vmess
-  server: 104.21.7.133
+  server: 172.64.229.21
   port: 443
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -46,26 +52,27 @@ proxies:
   ws-opts:
     path: /ws?ed=2048
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: ''
   tls: true
+  servername: vmess.lbw666.dpdns.org
 - name: US+Cloudflare 2
   type: vmess
-  server: 104.21.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  server: districts-tunes-advocate-recognition.trycloudflare.com
+  port: 443
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
   alterId: 0
   cipher: auto
   udp: true
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: districts-tunes-advocate-recognition.trycloudflare.com
   tls: true
-  servername: v2ray1.dozapp.xyz
+  servername: districts-tunes-advocate-recognition.trycloudflare.com
 - name: US+Cloudflare 3
   type: vmess
-  server: 104.21.80.180
+  server: 104.21.7.133
   port: 443
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -80,36 +87,22 @@ proxies:
   servername: vmess.lbw666.dpdns.org
 - name: US+Cloudflare 4
   type: vmess
-  server: hawk-appreciated-lately-aqua.trycloudflare.com
-  port: 443
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  server: 104.21.57.84
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
   cipher: auto
   udp: true
   network: ws
   ws-opts:
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+    path: /lMnsZUN4/
     headers:
-      Host: hawk-appreciated-lately-aqua.trycloudflare.com
+      Host: v2ray1.dozapp.xyz
   tls: true
-  servername: hawk-appreciated-lately-aqua.trycloudflare.com
-- name: US+GTHost
-  type: vmess
-  server: avgobeat.org
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: ''
-  tls: true
+  servername: v2ray1.dozapp.xyz
 - name: US+WPEngine
   type: vmess
-  server: 141.193.213.21
+  server: 141.193.213.20
   port: 8443
   uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
   alterId: 0
