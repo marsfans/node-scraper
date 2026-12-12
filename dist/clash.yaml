@@ -3,46 +3,9 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: DE+GTHost
-  type: vmess
-  server: 216.106.187.137
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: avgobeat.org
-  tls: true
-  servername: avgobeat.org
-- name: GB+Regxa
-  type: vmess
-  server: 83.147.19.242
-  port: 8448
-  uuid: ec23abba-e6ae-395a-8986-2bd39a377a78
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /xray/vmess
-    headers:
-      Host: google.com
-- name: SG+Viewqwest Pte
-  type: vmess
-  server: 195.133.135.238
-  port: 10086
-  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: raw
 - name: US+Cloudflare
   type: vmess
-  server: 172.64.229.21
+  server: 104.17.136.198
   port: 443
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -52,42 +15,12 @@ proxies:
   ws-opts:
     path: /ws?ed=2048
     headers:
-      Host: ''
+      Host: vmess.lbw666.dpdns.org
   tls: true
   servername: vmess.lbw666.dpdns.org
 - name: US+Cloudflare 2
   type: vmess
-  server: districts-tunes-advocate-recognition.trycloudflare.com
-  port: 443
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-    headers:
-      Host: districts-tunes-advocate-recognition.trycloudflare.com
-  tls: true
-  servername: districts-tunes-advocate-recognition.trycloudflare.com
-- name: US+Cloudflare 3
-  type: vmess
-  server: 104.21.7.133
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-- name: US+Cloudflare 4
-  type: vmess
-  server: 104.21.57.84
+  server: 104.18.19.2
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -100,6 +33,35 @@ proxies:
       Host: v2ray1.dozapp.xyz
   tls: true
   servername: v2ray1.dozapp.xyz
+- name: US+Cloudflare 3
+  type: trojan
+  server: de01.node.qixi.best
+  port: 443
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
+  udp: true
+  network: ws
+  ws-opts:
+    path: /download
+    headers:
+      Host: de01.node.qixi.best
+  tls: true
+  sni: de01.node.qixi.best
+  client-fingerprint: firefox
+- name: US+Cloudflare 4
+  type: vmess
+  server: 104.24.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ''
+  tls: true
+  servername: vmess.lbw666.dpdns.org
 - name: US+WPEngine
   type: vmess
   server: 141.193.213.20
