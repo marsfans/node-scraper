@@ -3,53 +3,22 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
+- name: SG+Alibaba.com Singapore E-Commerce Private
+  type: vmess
+  server: 8.222.172.146
+  port: 54327
+  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /pages
+    headers:
+      Host: 8.222.172.146
 - name: US+Cloudflare
   type: vmess
-  server: 104.17.136.198
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-- name: US+Cloudflare 2
-  type: vmess
-  server: 104.18.19.2
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  tls: true
-  servername: v2ray1.dozapp.xyz
-- name: US+Cloudflare 3
-  type: trojan
-  server: de01.node.qixi.best
-  port: 443
-  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
-  udp: true
-  network: ws
-  ws-opts:
-    path: /download
-    headers:
-      Host: de01.node.qixi.best
-  tls: true
-  sni: de01.node.qixi.best
-  client-fingerprint: firefox
-- name: US+Cloudflare 4
-  type: vmess
-  server: 104.24.0.1
+  server: 172.66.203.67
   port: 443
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -62,6 +31,90 @@ proxies:
       Host: ''
   tls: true
   servername: vmess.lbw666.dpdns.org
+- name: US+Cloudflare 2
+  type: vmess
+  server: 104.21.7.133
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+  tls: true
+- name: US+Cloudflare 3
+  type: vmess
+  server: 104.17.77.77
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: ''
+  tls: true
+  servername: v2ray1.dozapp.xyz
+- name: US+Cloudflare 4
+  type: trojan
+  server: 104.17.187.57
+  port: 443
+  password: zhs000666
+  udp: true
+  network: ws
+  ws-opts:
+    path: /?ed=2560&proxyip=ts.hpc.tw
+    headers:
+      Host: 666-4sd.pages.dev
+  tls: true
+  sni: 666-4sd.pages.dev
+  client-fingerprint: firefox
+- name: US+Cloudflare 5
+  type: vmess
+  server: belkin-techniques-handed-gdp.trycloudflare.com
+  port: 443
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+    headers:
+      Host: belkin-techniques-handed-gdp.trycloudflare.com
+  tls: true
+  servername: belkin-techniques-handed-gdp.trycloudflare.com
+- name: US+Cloudflare 6
+  type: vmess
+  server: us032019.ssgreen.org
+  port: 443
+  uuid: b36d5bfe-3a4a-4d94-b3ef-0186fa01d9c3
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: US032019.ssgreen.org
+  tls: true
+  servername: us032019.ssgreen.org
+- name: US+Fastly
+  type: trojan
+  server: 90.98.22.163
+  port: 443
+  password: PZ21Lf0lOv43ISp3wWtpOg
+  udp: true
+  network: xhttp
+  tls: true
+  sni: office.net
+  client-fingerprint: chrome
+  skip-cert-verify: true
 - name: US+WPEngine
   type: vmess
   server: 141.193.213.20
@@ -76,6 +129,20 @@ proxies:
     headers:
       Host: matrix.phonicsindia.mobi
   tls: true
+- name: US+Zoom Video Communications
+  type: trojan
+  server: 170.114.45.6
+  port: 443
+  password: 4d14d439-4f2e-4b71-a0e2-b49ed44c9396
+  udp: true
+  network: ws
+  ws-opts:
+    path: /trojan-ws
+    headers:
+      Host: id2.nathaya.web.id
+  tls: true
+  sni: support.nathaya.web.id
+  client-fingerprint: firefox
 proxy-groups:
 - name: 自动选择
   type: url-test
