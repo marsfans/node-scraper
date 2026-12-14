@@ -3,20 +3,56 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: SG+Alibaba.com Singapore E-Commerce Private
+- name: HK+Hong Kong Telecommunications
+  type: trojan
+  server: kaizen-hk-1.gocmydns.com
+  port: 443
+  password: 29db38f0-e302-3768-8867-0b9bf00c77e4cmynw
+  udp: true
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mm_grpc
+  tls: true
+  sni: www.zueuqnpjvcllc.co
+  skip-cert-verify: true
+- name: TH+Aceville Pte.ltd
   type: vmess
-  server: 8.222.172.146
-  port: 54327
-  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
+  server: 43.152.242.198
+  port: 39796
+  uuid: e30edbbd-c5cf-4547-ec6b-4496a7fa643f
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: US+Cloudflare
+  type: vmess
+  server: 172.67.152.183
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   udp: true
   network: ws
   ws-opts:
-    path: /pages
+    path: /ws?ed=2048
     headers:
-      Host: 8.222.172.146
-- name: US+Cloudflare
+      Host: ''
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+- name: US+Cloudflare 2
+  type: trojan
+  server: proxy.csctvawtfagent.com
+  port: 443
+  password: SvCfTrojanbcdd0a945ddc
+  udp: true
+  network: ws
+  ws-opts:
+    path: /trojan-cf
+    headers:
+      Host: proxy.csctvawtfagent.com
+  tls: true
+  sni: proxy.csctvawtfagent.com
+  client-fingerprint: chrome
+- name: US+Cloudflare 3
   type: vmess
   server: 172.66.203.67
   port: 443
@@ -31,23 +67,9 @@ proxies:
       Host: ''
   tls: true
   servername: vmess.lbw666.dpdns.org
-- name: US+Cloudflare 2
+- name: US+Cloudflare 4
   type: vmess
-  server: 104.21.7.133
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-  tls: true
-- name: US+Cloudflare 3
-  type: vmess
-  server: 104.17.77.77
+  server: 104.16.0.1
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -57,53 +79,9 @@ proxies:
   ws-opts:
     path: /lMnsZUN4/
     headers:
-      Host: ''
+      Host: v2ray1.dozapp.xyz
   tls: true
   servername: v2ray1.dozapp.xyz
-- name: US+Cloudflare 4
-  type: trojan
-  server: 104.17.187.57
-  port: 443
-  password: zhs000666
-  udp: true
-  network: ws
-  ws-opts:
-    path: /?ed=2560&proxyip=ts.hpc.tw
-    headers:
-      Host: 666-4sd.pages.dev
-  tls: true
-  sni: 666-4sd.pages.dev
-  client-fingerprint: firefox
-- name: US+Cloudflare 5
-  type: vmess
-  server: belkin-techniques-handed-gdp.trycloudflare.com
-  port: 443
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-    headers:
-      Host: belkin-techniques-handed-gdp.trycloudflare.com
-  tls: true
-  servername: belkin-techniques-handed-gdp.trycloudflare.com
-- name: US+Cloudflare 6
-  type: vmess
-  server: us032019.ssgreen.org
-  port: 443
-  uuid: b36d5bfe-3a4a-4d94-b3ef-0186fa01d9c3
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /wes
-    headers:
-      Host: US032019.ssgreen.org
-  tls: true
-  servername: us032019.ssgreen.org
 - name: US+Fastly
   type: trojan
   server: 90.98.22.163
@@ -113,36 +91,8 @@ proxies:
   network: xhttp
   tls: true
   sni: office.net
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: US+WPEngine
-  type: vmess
-  server: 141.193.213.20
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-  tls: true
-- name: US+Zoom Video Communications
-  type: trojan
-  server: 170.114.45.6
-  port: 443
-  password: 4d14d439-4f2e-4b71-a0e2-b49ed44c9396
-  udp: true
-  network: ws
-  ws-opts:
-    path: /trojan-ws
-    headers:
-      Host: id2.nathaya.web.id
-  tls: true
-  sni: support.nathaya.web.id
   client-fingerprint: firefox
+  skip-cert-verify: true
 proxy-groups:
 - name: 自动选择
   type: url-test
