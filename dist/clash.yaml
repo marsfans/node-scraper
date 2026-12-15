@@ -3,29 +3,209 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: HK+Hong Kong Telecommunications
-  type: trojan
-  server: kaizen-hk-1.gocmydns.com
-  port: 443
-  password: 29db38f0-e302-3768-8867-0b9bf00c77e4cmynw
-  udp: true
-  network: grpc
-  grpc-opts:
-    grpc-service-name: mm_grpc
-  tls: true
-  sni: www.zueuqnpjvcllc.co
-  skip-cert-verify: true
-- name: TH+Aceville Pte.ltd
+- name: CA+CloudFlare
   type: vmess
-  server: 43.152.242.198
-  port: 39796
-  uuid: e30edbbd-c5cf-4547-ec6b-4496a7fa643f
+  server: 188.114.97.6
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   udp: true
+  network: ws
+  ws-opts:
+    path: /ws?ed
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: CA+GLOBALTELEHOST Corp
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: none
+  udp: true
+- name: CA+Palmira Hosting
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: none
+  udp: true
+- name: CN+Beijing Baidu Netcom Science and Technology
+  type: vmess
+  server: 120.48.133.162
+  port: 10086
+  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+- name: DE+Catixs
+  type: trojan
+  server: 217.217.222.230
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: IR+Cloudhop
+  type: vmess
+  server: 45.131.4.255
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: v2ray1.dozapp.xyz
+  tls: true
+  servername: v2ray1.dozapp.xyz
+- name: JP+ByteVirt
+  type: vmess
+  server: 141.11.139.102
+  port: 32515
+  uuid: 081dbf5a-d8b6-40c8-96f8-3c4ca9f50442
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: JP+Oracle Cloud Infrastructure
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: none
+  udp: true
+  network: ws
+  ws-opts:
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: ''
+- name: KR+Oracle Cloud Infrastructure
+  type: vmess
+  server: 161.118.136.62
+  port: 23620
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+- name: MY+Alibaba.com
+  type: vmess
+  server: 47.250.135.244
+  port: 10000
+  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
+  alterId: 0
+  cipher: auto
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: 47.250.135.244
+- name: NL+Greenhost
+  type: ss
+  server: 82.38.31.174
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: PL+Atoro Hosting
+  type: vmess
+  server: 31.77.75.78.sslip.io
+  port: 2096
+  uuid: 55eb34d8-5d1a-4417-9ef8-93d7afdbf721
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ''
+  tls: true
+  servername: 31.77.75.78.sslip.io
+- name: SG+Datacamp
+  type: trojan
+  server: 86.38.247.109
+  port: 2087
+  password: sshs8_6481354771
+  udp: true
+  tls: true
+  sni: ul-singapore1.09vpn.com
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: SG+Datacamp 2
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: none
+  udp: true
+- name: SG+Datacamp 3
+  type: vmess
+  server: 149.88.23.202
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: SG+Google Cloud
+  type: trojan
+  server: f01.fzvip1.com
+  port: 27120
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
+  udp: true
+  tls: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: SG+Oracle Cloud Infrastructure
+  type: vmess
+  server: 158.178.239.36
+  port: 46236
+  uuid: 056cbc6a-8a51-4d1d-b825-555f4a269f64
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: SG+Oracle Cloud Infrastructure 2
+  type: vmess
+  server: 158.178.239.36
+  port: 63360
+  uuid: 2dbf7b63-01d3-4e4c-b4e8-0aaf44d0afc4
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: US+Aiyun Network
+  type: vmess
+  server: 23.95.133.221
+  port: 56536
+  uuid: 4bedfedb-dbf4-4326-f593-ad5e6f48b18a
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: US+CDN77 Seattle
+  type: vmess
+  server: 84.17.41.2
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: bj1aa2zyjxyamyuk.v.3dns.vip
 - name: US+Cloudflare
   type: vmess
-  server: 172.67.152.183
+  server: cf.877771.xyz
   port: 443
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -35,26 +215,26 @@ proxies:
   ws-opts:
     path: /ws?ed=2048
     headers:
-      Host: ''
+      Host: vmess.lbw666.dpdns.org
   tls: true
   servername: vmess.lbw666.dpdns.org
 - name: US+Cloudflare 2
-  type: trojan
-  server: proxy.csctvawtfagent.com
-  port: 443
-  password: SvCfTrojanbcdd0a945ddc
+  type: vmess
+  server: 104.21.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   udp: true
   network: ws
   ws-opts:
-    path: /trojan-cf
+    path: /lMnsZUN4/
     headers:
-      Host: proxy.csctvawtfagent.com
+      Host: v2ray1.dozapp.xyz
   tls: true
-  sni: proxy.csctvawtfagent.com
-  client-fingerprint: chrome
 - name: US+Cloudflare 3
   type: vmess
-  server: 172.66.203.67
+  server: 104.27.0.1
   port: 443
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -69,19 +249,28 @@ proxies:
   servername: vmess.lbw666.dpdns.org
 - name: US+Cloudflare 4
   type: vmess
-  server: 104.16.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  server: proceedings-shall-acting-cookie.trycloudflare.com
+  port: 443
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
   alterId: 0
   cipher: auto
   udp: true
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: proceedings-shall-acting-cookie.trycloudflare.com
   tls: true
-  servername: v2ray1.dozapp.xyz
+  servername: proceedings-shall-acting-cookie.trycloudflare.com
+- name: US+Cogent Communications
+  type: trojan
+  server: 38.80.191.149
+  port: 8444
+  password: GangUs2026Tr0jan
+  udp: true
+  tls: true
+  sni: www.tesla.com
+  skip-cert-verify: true
 - name: US+Fastly
   type: trojan
   server: 90.98.22.163
@@ -91,8 +280,141 @@ proxies:
   network: xhttp
   tls: true
   sni: office.net
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   skip-cert-verify: true
+- name: US+GTHost
+  type: vmess
+  server: 169.197.142.22
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: ''
+- name: US+GTHost 2
+  type: vmess
+  server: 162.251.60.97
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: none
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: US+Globaltelehost Corp
+  type: vmess
+  server: 38.91.107.188
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  tls: true
+  servername: xmfhlpy.com
+- name: US+Globaltelehost Corp 2
+  type: vmess
+  server: 38.91.107.49
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: US+Ipxo
+  type: trojan
+  server: 157.254.38.210
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  udp: true
+  tls: true
+  sni: hk.catxstar.com
+- name: US+NetLab Global
+  type: vmess
+  server: 154.9.249.77
+  port: 20244
+  uuid: b085d8e6-42c1-4d24-9d88-f55ec5b68842
+  alterId: 0
+  cipher: none
+  udp: true
+  network: ws
+  ws-opts:
+    path: /b085d8e6
+    headers:
+      Host: 154.9.249.77
+- name: US+Oracle Cloud Infrastructure
+  type: vmess
+  server: 129.146.143.80
+  port: 48111
+  uuid: d4603cc2-e0ee-4651-83f5-1db5b7168177
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: US+Oracle Cloud Infrastructure 2
+  type: vmess
+  server: 129.146.77.248
+  port: 39495
+  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: ''
+- name: US+Vantiva USA Shared Services
+  type: vmess
+  server: 157.254.227.206
+  port: 443
+  uuid: 3b695c5b-cb28-4bb2-9b2e-4e1daddf6151
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /3b695c5b-cb28-
+    headers:
+      Host: ''
+  tls: true
+  servername: xsj005-10.facai2024.com
+- name: US+Vultr Holdings
+  type: vmess
+  server: 149.248.20.98
+  port: 443
+  uuid: a18814d7-0789-4716-812a-8fba3e829ce1
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: US+objx.net
+  type: vmess
+  server: 67.220.85.46
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: aes-128-gcm
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: US+objx.net 2
+  type: vmess
+  server: 67.220.95.3
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: none
+  udp: true
 proxy-groups:
 - name: 自动选择
   type: url-test
