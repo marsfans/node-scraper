@@ -3,29 +3,44 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: CN+China Unicom Guangdong Province Network
+- name: CA+CloudFlare
   type: vmess
-  server: 27.42.148.3
-  port: 22222
-  uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
-  alterId: 0
-  cipher: auto
-  udp: true
-- name: IR+Cloudhop
-  type: vmess
-  server: 45.131.4.255
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  server: 188.114.96.3
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   udp: true
   network: ws
   ws-opts:
-    path: /lMnsZUN4/?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    path: /ws
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: ''
   tls: true
-  servername: v2ray1.dozapp.xyz
+  servername: vmess.lbw666.dpdns.org
+- name: CN+China Unicom Guangdong Province Network
+  type: vmess
+  server: guangzhou.ednovas.life
+  port: 22222
+  uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: GB+Akamai Technologies
+  type: vmess
+  server: uk01a.anyco.vip
+  port: 443
+  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /ccLS/fsldse_192.m3u8
+    headers:
+      Host: www.bing.com
+  tls: true
+  servername: uk01a.anyco.vip
 - name: IT+Tumpi Networks Srls
   type: vmess
   server: 202.50.253.123
@@ -47,34 +62,11 @@ proxies:
   alterId: 0
   cipher: auto
   udp: true
-- name: US+Cloudflare
-  type: trojan
-  server: us02.node.qixi.best
-  port: 443
-  password: 42611d09-569f-4d3b-ab8b-6114e41e2aa1
-  udp: true
-  network: ws
   ws-opts:
-    path: /download
-    headers:
-      Host: us02.node.qixi.best
-  tls: true
-  sni: us02.node.qixi.best
-  client-fingerprint: firefox
-- name: US+Cloudflare 2
-  type: trojan
-  server: proxy.csctvawtfagent.com
-  port: 443
-  password: SvCfTrojanbcdd0a945ddc
-  udp: true
-  network: ws
-  ws-opts:
-    path: /trojan-cf
+    path: /
     headers:
       Host: ''
-  tls: true
-  sni: proxy.csctvawtfagent.com
-- name: US+Cloudflare 3
+- name: US+Cloudflare
   type: vmess
   server: 104.17.136.198
   port: 443
@@ -88,9 +80,10 @@ proxies:
     headers:
       Host: vmess.lbw666.dpdns.org
   tls: true
-- name: US+Cloudflare 4
+  servername: vmess.lbw666.dpdns.org
+- name: US+Cloudflare 2
   type: vmess
-  server: 104.17.77.77
+  server: 104.18.0.181
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -103,36 +96,72 @@ proxies:
       Host: ''
   tls: true
   servername: v2ray1.dozapp.xyz
-- name: US+Cloudflare 5
-  type: vmess
-  server: 104.24.0.1
+- name: US+Cloudflare 3
+  type: trojan
+  server: 104.17.187.57
   port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  password: zhs000666
+  udp: true
+  network: ws
+  ws-opts:
+    path: /?ed=2560&proxyip=ts.hpc.tw
+    headers:
+      Host: 666-4sd.pages.dev
+  tls: true
+  sni: 666-4sd.pages.dev
+  client-fingerprint: firefox
+- name: US+Cloudflare 4
+  type: vmess
+  server: inspections-assists-successful-hints.trycloudflare.com
+  port: 443
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
   alterId: 0
   cipher: auto
   udp: true
   network: ws
   ws-opts:
-    path: /ws
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+    headers:
+      Host: inspections-assists-successful-hints.trycloudflare.com
+  tls: true
+  servername: inspections-assists-successful-hints.trycloudflare.com
+- name: US+Cloudflare 5
+  type: trojan
+  server: knz9lvezu0ds.mooiieenn.workers.dev
+  port: 443
+  password: 50414e45-4c5f-5a45-5553-0bc3065943fb
+  udp: true
+  tls: true
+- name: US+Cloudflare 6
+  type: trojan
+  server: us01.node.qixi.best
+  port: 443
+  password: 42611d09-569f-4d3b-ab8b-6114e41e2aa1
+  udp: true
+  network: ws
+  ws-opts:
+    path: /download
+    headers:
+      Host: us01.node.qixi.best
+  tls: true
+  sni: us01.node.qixi.best
+  client-fingerprint: firefox
+- name: US+Cloudflare 7
+  type: trojan
+  server: russia.com
+  port: 443
+  password: bpb-trojan
+  udp: true
+  network: ws
+  ws-opts:
+    path: /tr?ed=2560
     headers:
       Host: ''
   tls: true
-  servername: vmess.lbw666.dpdns.org
-- name: US+Cloudflare 6
-  type: vmess
-  server: interpretation-special-reading-consequence.trycloudflare.com
-  port: 443
-  uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
-    headers:
-      Host: interpretation-special-reading-consequence.trycloudflare.com
-  tls: true
-  servername: interpretation-special-reading-consequence.trycloudflare.com
+  sni: kargar001.pages.dev
+  client-fingerprint: chrome
+  alpn:
+  - h3
 - name: US+GTHost
   type: vmess
   server: 68.67.199.15
