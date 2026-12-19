@@ -3,23 +3,35 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: CA+CloudFlare
+- name: CR+CloudFlare Latin America S.R.L
   type: trojan
-  server: 188.114.98.0
+  server: 190.93.246.83
   port: 443
-  password: SvCfTrojanbcdd0a945ddc
+  password: GanNiNiangJiBai-Gun
   udp: true
   network: ws
   ws-opts:
-    path: /trojan-cf
+    path: /
     headers:
-      Host: proxy.csctvawtfagent.com
+      Host: ganniniang-hahaha.pages.dev
   tls: true
-  sni: proxy.csctvawtfagent.com
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
+  sni: ganniniang-hahaha.pages.dev
+  client-fingerprint: unsafe
 - name: IT+Tumpi Networks Srls
+  type: vmess
+  server: 202.50.253.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+  tls: true
+  servername: xmfhlpy.com
+- name: IT+Tumpi Networks Srls 2
   type: vmess
   server: 202.50.253.105
   port: 11371
@@ -29,6 +41,18 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
+- name: JP+Oracle Cloud Infrastructure
+  type: trojan
+  server: 193.123.160.109
+  port: 8443
+  password: F3NzMNuYnG7akU2mSlBY
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
 - name: SG+Viewqwest Pte
   type: vmess
   server: 195.133.135.238
@@ -41,22 +65,37 @@ proxies:
     path: /
     headers:
       Host: ''
-- name: TW+Chunghwa Telecom Co.
+- name: US+AWS EC2
   type: trojan
-  server: 1.165.9.27
-  port: 443
-  password: ba2fc863-a792-4163-b2e6-d8b529fec1e7
+  server: us003.421421.xyz
+  port: 20230
+  password: e20fd145-65f1-4aa3-96be-da0524bbb16e
   udp: true
   network: ws
   ws-opts:
-    path: /images
+    path: '%2F'
     headers:
-      Host: zephyr-tw2.bpca2026.top
+      Host: ''
   tls: true
-  sni: zephyr-tw2.bpca2026.top
+  sni: www.alibaba.com
+  skip-cert-verify: true
 - name: US+Cloudflare
   type: vmess
-  server: 104.24.0.1
+  server: openai.com
+  port: 443
+  uuid: e6b39bae-ee37-4565-b8af-8bb35189013b
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /e6b39bae-ee37-4565-b8af-8bb35189013b-vmess
+    headers:
+      Host: raising-brunette-pointing-orbit.trycloudflare.com
+  tls: true
+- name: US+Cloudflare 2
+  type: vmess
+  server: 104.27.0.1
   port: 443
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -66,27 +105,12 @@ proxies:
   ws-opts:
     path: /ws
     headers:
-      Host: ''
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-- name: US+Cloudflare 2
-  type: vmess
-  server: cf.877771.xyz
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
       Host: vmess.lbw666.dpdns.org
   tls: true
   servername: vmess.lbw666.dpdns.org
 - name: US+Cloudflare 3
   type: vmess
-  server: 104.21.0.1
+  server: 104.21.91.53
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -99,20 +123,49 @@ proxies:
       Host: ''
   tls: true
   servername: v2ray1.dozapp.xyz
-- name: US+GTHost
+- name: US+Cloudflare 4
   type: vmess
-  server: 173.232.182.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 172.64.229.21
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   udp: true
+  network: ws
   ws-opts:
-    path: /
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+- name: US+Cloudflare 5
+  type: trojan
+  server: 104.19.173.68
+  port: 443
+  password: d0298536-d670-4045-bbb1-ddd5ea68683e
+  udp: true
+  network: ws
+  ws-opts:
+    path: /azadnet-5vk.pages.dev/?ed=2560&PROT_TYPE=trojan
     headers:
       Host: ''
   tls: true
-  servername: xmfhlpy.com
+  sni: azadnet-5vk.pages.dev
+  client-fingerprint: chrome
+- name: US+Cloudflare 6
+  type: trojan
+  server: 104.17.187.57
+  port: 443
+  password: zhs000666
+  udp: true
+  network: ws
+  ws-opts:
+    path: /?ed=2560&proxyip=ts.hpc.tw
+    headers:
+      Host: 666-4sd.pages.dev
+  tls: true
+  sni: 666-4sd.pages.dev
+  client-fingerprint: firefox
 proxy-groups:
 - name: 自动选择
   type: url-test
