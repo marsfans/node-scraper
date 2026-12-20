@@ -3,36 +3,6 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: CA+CloudFlare
-  type: trojan
-  server: 188.114.98.0
-  port: 443
-  password: SvCfTrojanbcdd0a945ddc
-  udp: true
-  network: ws
-  ws-opts:
-    path: /trojan-cf
-    headers:
-      Host: proxy.csctvawtfagent.com
-  tls: true
-  sni: proxy.csctvawtfagent.com
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-- name: CR+CloudFlare Latin America S.R.L
-  type: trojan
-  server: 190.93.246.83
-  port: 443
-  password: GanNiNiangJiBai-Gun
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: ganniniang-hahaha.pages.dev
-  tls: true
-  sni: ganniniang-hahaha.pages.dev
-  client-fingerprint: unsafe
 - name: DE+NetCrafters OU
   type: vmess
   server: 62.60.217.179
@@ -45,8 +15,18 @@ proxies:
   ws-opts:
     path: /Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY
     headers:
-      Host: 62.60.217.179
+      Host: ''
 - name: IT+Tumpi Networks Srls
+  type: vmess
+  server: 202.50.253.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: IT+Tumpi Networks Srls 2
   type: vmess
   server: 202.50.253.132
   port: 11371
@@ -60,16 +40,6 @@ proxies:
       Host: ''
   tls: true
   servername: xmfhlpy.com
-- name: IT+Tumpi Networks Srls 2
-  type: vmess
-  server: 202.50.253.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
 - name: SG+Viewqwest Pte
   type: vmess
   server: 195.133.135.238
@@ -78,21 +48,24 @@ proxies:
   alterId: 0
   cipher: auto
   udp: true
-- name: TW+Chunghwa Telecom Co.
-  type: trojan
-  server: zephyr-tw2.bpca2026.top
-  port: 443
-  password: ba2fc863-a792-4163-b2e6-d8b529fec1e7
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: TH+Alibaba.com Singapore E-Commerce Private
+  type: vmess
+  server: 8.213.195.38
+  port: 31674
+  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
+  alterId: 0
+  cipher: auto
   udp: true
   network: ws
   ws-opts:
-    path: /images
+    path: /111
     headers:
-      Host: zephyr-tw2.bpca2026.top
-  tls: true
-  sni: zephyr-tw2.bpca2026.top
-  skip-cert-verify: true
-- name: TW+Chunghwa Telecom Co. 2
+      Host: ''
+- name: TW+Chunghwa Telecom Co.
   type: trojan
   server: zhilegelian2.bpca2026.top
   port: 443
@@ -108,38 +81,36 @@ proxies:
   skip-cert-verify: true
 - name: US+Cloudflare
   type: vmess
-  server: comic-bases-antique-six.trycloudflare.com
-  port: 443
-  uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
+  server: 104.18.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
   cipher: auto
   udp: true
   network: ws
   ws-opts:
-    path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
+    path: /lMnsZUN4/
     headers:
-      Host: ''
+      Host: v2ray1.dozapp.xyz
   tls: true
-  servername: comic-bases-antique-six.trycloudflare.com
-- name: US+Cloudflare 10
-  type: trojan
-  server: 104.18.42.98
+  servername: v2ray1.dozapp.xyz
+- name: US+Cloudflare 2
+  type: vmess
+  server: 104.16.0.1
   port: 443
-  password: xhl549341
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
   udp: true
   network: ws
   ws-opts:
-    path: /?ed=2560
+    path: /ws?ed=2048
     headers:
-      Host: tro.baiyi.cloudns.org
+      Host: vmess.lbw666.dpdns.org
   tls: true
-  sni: tro.baiyi.cloudns.org
-  client-fingerprint: chrome
-  alpn:
-  - h3
-- name: US+Cloudflare 2
+- name: US+Cloudflare 3
   type: vmess
-  server: 172.64.229.21
+  server: 172.66.0.1
   port: 443
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -152,7 +123,7 @@ proxies:
       Host: ''
   tls: true
   servername: vmess.lbw666.dpdns.org
-- name: US+Cloudflare 3
+- name: US+Cloudflare 4
   type: vmess
   server: openai.com
   port: 443
@@ -167,93 +138,6 @@ proxies:
       Host: raising-brunette-pointing-orbit.trycloudflare.com
   tls: true
   servername: raising-brunette-pointing-orbit.trycloudflare.com
-- name: US+Cloudflare 4
-  type: trojan
-  server: singapore.com
-  port: 443
-  password: bpb-trojan
-  udp: true
-  network: ws
-  ws-opts:
-    path: /tr?ed=2560
-    headers:
-      Host: kargar001.pages.dev
-  tls: true
-  sni: kargar001.pages.dev
-  client-fingerprint: randomized
-  alpn:
-  - h3
-- name: US+Cloudflare 5
-  type: trojan
-  server: 104.19.45.195
-  port: 443
-  password: pH[]S[Bh:_:D6T4k
-  udp: true
-  network: ws
-  ws-opts:
-    path: /trsVu9Ualb1DOfGjpw
-    headers:
-      Host: ''
-  tls: true
-  sni: AZaDneT-692.PagEs.DEv
-  client-fingerprint: android
-- name: US+Cloudflare 6
-  type: trojan
-  server: 104.19.173.68
-  port: 443
-  password: d0298536-d670-4045-bbb1-ddd5ea68683e
-  udp: true
-  network: ws
-  ws-opts:
-    path: /azadnet-5vk.pages.dev/?ed=2560&PROT_TYPE=trojan
-    headers:
-      Host: ''
-  tls: true
-  sni: azadnet-5vk.pages.dev
-  client-fingerprint: chrome
-- name: US+Cloudflare 7
-  type: trojan
-  server: 104.17.187.57
-  port: 443
-  password: zhs000666
-  udp: true
-  network: ws
-  ws-opts:
-    path: /?ed=2560&proxyip=ts.hpc.tw
-    headers:
-      Host: 666-4sd.pages.dev
-  tls: true
-  sni: 666-4sd.pages.dev
-  client-fingerprint: firefox
-- name: US+Cloudflare 8
-  type: vmess
-  server: 104.16.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-  tls: true
-- name: US+Cloudflare 9
-  type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: ''
-  tls: true
-  servername: v2ray1.dozapp.xyz
 proxy-groups:
 - name: 自动选择
   type: url-test
