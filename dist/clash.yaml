@@ -18,6 +18,16 @@ proxies:
       Host: 62.60.217.179
 - name: IT+Tumpi Networks Srls
   type: vmess
+  server: 202.50.253.105
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: IT+Tumpi Networks Srls 2
+  type: vmess
   server: 202.50.253.132
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -30,24 +40,6 @@ proxies:
       Host: ''
   tls: true
   servername: xmfhlpy.com
-- name: IT+Tumpi Networks Srls 2
-  type: vmess
-  server: 202.50.253.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: JP+Oracle Cloud Infrastructure
-  type: trojan
-  server: 193.123.160.109
-  port: 8443
-  password: F3NzMNuYnG7akU2mSlBY
-  udp: true
-  tls: true
-  skip-cert-verify: true
 - name: SG+Viewqwest Pte
   type: vmess
   server: 195.133.135.238
@@ -56,23 +48,28 @@ proxies:
   alterId: 0
   cipher: auto
   udp: true
-- name: TW+Chunghwa Telecom Co.
-  type: trojan
-  server: zhilegelian2.bpca2026.top
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: US+Cloudflare
+  type: vmess
+  server: 172.64.229.21
   port: 443
-  password: 426c7116-e852-419a-96da-2a431e965134
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
   udp: true
   network: ws
   ws-opts:
-    path: /images
+    path: /ws?ed=2048
     headers:
-      Host: zhilegelian2.bpca2026.top
+      Host: ''
   tls: true
-  sni: zhilegelian2.bpca2026.top
-  skip-cert-verify: true
-- name: US+Cloudflare
+  servername: vmess.lbw666.dpdns.org
+- name: US+Cloudflare 2
   type: vmess
-  server: 104.24.0.1
+  server: 104.26.0.1
   port: 443
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -82,10 +79,39 @@ proxies:
   ws-opts:
     path: /ws
     headers:
-      Host: ''
+      Host: vmess.lbw666.dpdns.org
   tls: true
-  servername: vmess.lbw666.dpdns.org
-- name: US+Cloudflare 2
+- name: US+Cloudflare 3
+  type: vmess
+  server: comic-bases-antique-six.trycloudflare.com
+  port: 443
+  uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
+    headers:
+      Host: comic-bases-antique-six.trycloudflare.com
+  tls: true
+  servername: comic-bases-antique-six.trycloudflare.com
+- name: US+Cloudflare 4
+  type: vmess
+  server: 104.26.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+  tls: true
+  servername: v2ray1.dozapp.xyz
+- name: US+Cloudflare 5
   type: vmess
   server: openai.com
   port: 443
@@ -99,50 +125,7 @@ proxies:
     headers:
       Host: raising-brunette-pointing-orbit.trycloudflare.com
   tls: true
-- name: US+Cloudflare 3
-  type: vmess
-  server: 104.16.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-  tls: true
-- name: US+Cloudflare 4
-  type: vmess
-  server: dispatched-ref-highly-player.trycloudflare.com
-  port: 443
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-    headers:
-      Host: dispatched-ref-highly-player.trycloudflare.com
-  tls: true
-  servername: dispatched-ref-highly-player.trycloudflare.com
-- name: US+Cloudflare 5
-  type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: ''
-  tls: true
-  servername: v2ray1.dozapp.xyz
+  servername: raising-brunette-pointing-orbit.trycloudflare.com
 proxy-groups:
 - name: 自动选择
   type: url-test
