@@ -3,19 +3,27 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: CA+Cloudflare
+- name: CA+CloudFlare
   type: vmess
-  server: saas.sin.fan
+  server: 188.114.97.6
   port: 80
-  uuid: 08d8a02f-115b-484b-8055-14983e4add13
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   udp: true
   network: ws
   ws-opts:
-    path: 08d8a02f-115b-484b-8055-14983e4add13-vm
+    path: /ws?ed
     headers:
-      Host: cf5.634193.xyz
+      Host: vmess.lbw666.dpdns.org
+- name: CN+Huawei Cloud Service
+  type: trojan
+  server: 122.9.212.100
+  port: 3110
+  password: 15d2732f-8431-5ecb-a461-948f75a6b041
+  udp: true
+  tls: true
+  sni: bua01.bbprovm.com
 - name: DE+NetCrafters OU
   type: vmess
   server: 62.60.217.179
@@ -29,83 +37,20 @@ proxies:
     path: /Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY
     headers:
       Host: ''
-- name: HK+AWS EC2
+- name: IN+GSL Networks Pty
   type: vmess
-  server: dog-tw.kunlun01dns.com
-  port: 21034
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  server: 155.117.141.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-- name: HK+AWS EC2 2
-  type: vmess
-  server: dog-hk.kunlun01dns.com
-  port: 21041
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-  alterId: 0
-  cipher: auto
-  udp: true
-- name: HK+AWS EC2 3
-  type: vmess
-  server: dog-us.kunlun01dns.com
-  port: 21010
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-  alterId: 0
-  cipher: auto
-  udp: true
-- name: HK+AWS EC2 4
-  type: vmess
-  server: dog-tw.kunlun01dns.com
-  port: 21036
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-  alterId: 0
-  cipher: auto
-  udp: true
-- name: HK+AWS EC2 5
-  type: vmess
-  server: dog-us.kunlun01dns.com
-  port: 21009
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-  alterId: 0
-  cipher: auto
-  udp: true
-- name: HK+AWS EC2 6
-  type: vmess
-  server: dog-us.kunlun01dns.com
-  port: 21012
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: raw
-- name: HK+AWS EC2 7
-  type: vmess
-  server: board-02.ddnskunlun.com
-  port: 11998
-  uuid: 4fa65799-694e-316b-b2d3-30c793777cbf
-  alterId: 0
-  cipher: auto
-  udp: true
-- name: HK+AWS EC2 8
-  type: vmess
-  server: dog-hk.kunlun01dns.com
-  port: 21018
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-  alterId: 0
-  cipher: auto
-  udp: true
-- name: PL+ExpressHost
-  type: trojan
-  server: 130.78.31.166
-  port: 2096
-  password: 1JBRHV0Qd6vcaqFmujH1U4UJuPcUXkmH
-  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
   tls: true
-  sni: node-7412808bcf.hosttcp.fun
-  client-fingerprint: firefox
-  alpn:
-  - h2
-  - http/1.1
+  servername: xmfhlpy.com
 - name: SG+Viewqwest Pte
   type: vmess
   server: 195.133.135.238
@@ -114,6 +59,10 @@ proxies:
   alterId: 0
   cipher: auto
   udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
 - name: US+Cloudflare
   type: vmess
   server: profession-clarke-adrian-somebody.trycloudflare.com
@@ -131,18 +80,34 @@ proxies:
   servername: profession-clarke-adrian-somebody.trycloudflare.com
 - name: US+Cloudflare 2
   type: vmess
-  server: 104.18.37.116
-  port: 80
+  server: 172.67.152.183
+  port: 443
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   udp: true
   network: ws
   ws-opts:
-    path: /ws
+    path: /ws?ed=2048
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: ''
+  tls: true
+  servername: vmess.lbw666.dpdns.org
 - name: US+Cloudflare 3
+  type: vmess
+  server: 104.27.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+  tls: true
+- name: US+Cloudflare 4
   type: vmess
   server: openai.com
   port: 443
@@ -157,9 +122,9 @@ proxies:
       Host: raising-brunette-pointing-orbit.trycloudflare.com
   tls: true
   servername: raising-brunette-pointing-orbit.trycloudflare.com
-- name: US+Cloudflare 4
+- name: US+Cloudflare 5
   type: vmess
-  server: 104.21.7.133
+  server: 104.16.0.1
   port: 80
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -167,37 +132,23 @@ proxies:
   udp: true
   network: ws
   ws-opts:
-    path: /ws?ed=2048
+    path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: US+Cloudflare 5
-  type: vmess
-  server: 104.16.79.73
-  port: 80
-  uuid: d94c0c3e-94cc-4177-ae6d-9a2ead84cd97
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /d3d3LmlyYW5ob3N0LmNvbQ==
-    headers:
-      Host: https.http.www.net.com.ramseyv2.ir.
 - name: US+Cloudflare 6
-  type: vmess
-  server: 104.27.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
+  type: trojan
+  server: 104.21.13.111
+  port: 443
+  password: SvCfTrojanbcdd0a945ddc
   udp: true
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: /trojan-cf
     headers:
-      Host: ''
+      Host: proxy.csctvawtfagent.com
   tls: true
-  servername: v2ray1.dozapp.xyz
+  sni: proxy.csctvawtfagent.com
+  skip-cert-verify: true
 - name: US+Fastly
   type: trojan
   server: ipfaast2.kingmna.com
@@ -209,28 +160,17 @@ proxies:
   sni: office.net
   client-fingerprint: chrome
   skip-cert-verify: true
-- name: US+GTHost
+- name: US+Lite Info
   type: vmess
-  server: 173.232.201.44
+  server: 45.86.50.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   ws-opts:
-    path: /
     headers:
-      Host: ''
-  tls: true
-  servername: xmfhlpy.com
-- name: US+GTHost 2
-  type: vmess
-  server: 173.232.201.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
+      Host: xmfhlpy.com
   tls: true
   servername: xmfhlpy.com
 proxy-groups:
