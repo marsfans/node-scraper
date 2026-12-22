@@ -65,19 +65,17 @@ proxies:
       Host: ''
 - name: US+Cloudflare
   type: vmess
-  server: profession-clarke-adrian-somebody.trycloudflare.com
-  port: 443
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  server: 104.16.0.1
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   udp: true
   network: ws
   ws-opts:
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+    path: /ws
     headers:
-      Host: profession-clarke-adrian-somebody.trycloudflare.com
-  tls: true
-  servername: profession-clarke-adrian-somebody.trycloudflare.com
+      Host: vmess.lbw666.dpdns.org
 - name: US+Cloudflare 2
   type: vmess
   server: 172.67.152.183
@@ -123,19 +121,6 @@ proxies:
   tls: true
   servername: raising-brunette-pointing-orbit.trycloudflare.com
 - name: US+Cloudflare 5
-  type: vmess
-  server: 104.16.0.1
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: US+Cloudflare 6
   type: trojan
   server: 104.21.13.111
   port: 443
