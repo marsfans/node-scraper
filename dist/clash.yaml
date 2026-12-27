@@ -2,7 +2,101 @@ mixed-port: 7890
 allow-lan: true
 mode: rule
 log-level: info
-proxies: []
+proxies:
+- name: KZ+GTHost
+  type: vmess
+  server: 136.176.125.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  ws-opts:
+    headers:
+      Host: xmfhlpy.com
+  tls: true
+  servername: xmfhlpy.com
+- name: SG+ACE
+  type: trojan
+  server: 43.174.246.31
+  port: 443
+  password: wczsjd7JJitMfGASCiRrQg==
+  udp: true
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ''
+  tls: true
+  sni: i.jiecs.top
+- name: TW+Chunghwa Telecom Co.
+  type: trojan
+  server: iikk.j7qe.47mb.a.rros.cc
+  port: 9444
+  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
+  udp: true
+  tls: true
+  sni: iikk.j7qe.47mb.a.rros.cc
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: US+Cloudflare
+  type: vmess
+  server: 104.18.0.181
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+  tls: true
+- name: US+Cloudflare 2
+  type: vmess
+  server: 104.21.7.133
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ''
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+- name: US+Cloudflare 3
+  type: vmess
+  server: 104.17.136.198
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+  tls: true
+- name: US+Cloudflare 4
+  type: vmess
+  server: 172.64.154.211
+  port: 443
+  uuid: e6b39bae-ee37-4565-b8af-8bb35189013b
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /e6b39bae-ee37-4565-b8af-8bb35189013b-vmess
+    headers:
+      Host: raising-brunette-pointing-orbit.trycloudflare.com
+  tls: true
+  servername: raising-brunette-pointing-orbit.trycloudflare.com
 proxy-groups:
 - name: 自动选择
   type: url-test
